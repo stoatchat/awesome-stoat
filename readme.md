@@ -80,6 +80,7 @@ For a full list of clients with more information, check out the [Stoat Clients p
 - [ReviteRevived](https://github.com/ReviteRevived/revite) - Fork of the For Legacy Web client with improvements.
 - [UStoat](https://github.com/spyro24/ustoat) - A Stoat client writen in Python.
 - [Avia Client](https://github.com/AvaLilac/for-desktop) - Fork of the Destkop/Web App to add Plugins/QuickCSS/Themes Support to stoat
+- [Community Edition for Stoat](https://github.com/31i-bit/stoat-windows-client) - An independent open-source Windows desktop client for official and self-hosted Stoat instances, with a particular focus on gaming guilds, clans and private communities that value privacy and control over their own infrastructure. Provides integrated server selection, push-to-talk, global hotkeys and usability improvements without requiring modifications to the server backend or web frontend.
 
 ## Contributing
 
