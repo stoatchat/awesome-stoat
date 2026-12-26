@@ -80,6 +80,7 @@ For a full list of clients with more information, check out the [Stoat Clients p
 - [ReviteRevived](https://github.com/ReviteRevived/revite) - Fork of the For Legacy Web client with improvements.
 - [UStoat](https://github.com/spyro24/ustoat) - A Stoat client writen in Python.
 - [Avia Client](https://github.com/AvaLilac/for-desktop) - Fork of the Destkop/Web App to add Plugins/QuickCSS/Themes Support to stoat
+- [stoat-tui](https://github.com/Rutytoi220/stoat-tui) - Unofficial Rust terminal client for Stoat with multi-account support, 2FA login, Kitty graphics avatars/images, DMs, server channels, and file uploads.
 
 ## Contributing
 
